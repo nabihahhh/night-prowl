@@ -1,0 +1,21 @@
+{
+  "name": "night-prowl",
+  "version": "0.1.0",
+  "description": "Night Prowl: a small top-down pixel-art arcade game about a calico cat in a moonlit garden.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node tools/serve.js",
+    "test": "node --test \"tests/unit/*.test.js\"",
+    "test:e2e": "playwright test",
+    "media": "node tools/capture-media.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "gifenc": "^1.0.3",
+    "pngjs": "^7.0.0"
+  }
+}

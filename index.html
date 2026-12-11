@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Night Prowl</title>
+  <!-- Empty data-URI favicon so the browser does not request /favicon.ico (avoids a 404 console error). -->
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <!-- Logical resolution 320x240; CSS scales it 3x to 960x720. -->
+    <canvas id="game" width="320" height="240" aria-label="Night Prowl game canvas"></canvas>
+    <noscript>
+      <p class="hint">Night Prowl needs JavaScript. Serve this folder with <code>npm start</code>
+      (or <code>python -m http.server 8080</code>) and open http://localhost:8080. Opening the file directly will not work.</p>
+    </noscript>
+    <p class="credit">Created by <a href="https://nabihahk.com/" target="_blank" rel="noopener">nabihahk.com</a></p>
+  </main>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
